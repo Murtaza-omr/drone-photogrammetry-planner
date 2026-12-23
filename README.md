@@ -14,7 +14,7 @@
 
 # مخطّط مهام التصوير المساحي للمسيّرات | Drone Photogrammetry Mission Planner
 
-**المبرمج مرتضى · Programmer Mortada**
+**المطور مرتضى · Developer Mortada**
 
 🔗 المعاينة Live Preview: https://murtaza-omr.github.io/drone-photogrammetry-planner/
 📦 المستودع Repository: https://github.com/Murtaza-omr/drone-photogrammetry-planner
@@ -46,15 +46,15 @@ A real drone photogrammetry mission planner, like the Pix4D/DroneDeploy planning
 ⚠️ Planning/calculation only: it does not control your drone and does not replace your flight app or local flight permissions. Check altitude limits and laws in your country before flying.
 
 ---
-المبرمج مرتضى · Programmer Mortada
+المطور مرتضى · Developer Mortada
 
 ---
 
 ## 🔎 كلمات بحث | Keywords
 
-**English:** drone photogrammetry planner, aerial mapping, GSD calculator, flight lines, survey mission planning, overlap calculator, Arabic RTL, bilingual web app, real dashboard, Sabouna AI assistant, Programmer Mortada.
+**English:** drone photogrammetry planner, aerial mapping, GSD calculator, flight lines, survey mission planning, overlap calculator, Arabic RTL, bilingual web app, real dashboard, Sabouna AI assistant, Developer Mortada.
 
-**بالعربي:** تصوير مساحي بالمسيّرات، خرائط جوية، حاسبة GSD، تخطيط مهام مسح، تطبيق ويب عربي إنجليزي، لوحة تحكم حقيقية، مساعد صابونة AI، المبرمج مرتضى.
+**بالعربي:** تصوير مساحي بالمسيّرات، خرائط جوية، حاسبة GSD، تخطيط مهام مسح، تطبيق ويب عربي إنجليزي، لوحة تحكم حقيقية، مساعد صابونة AI، المطور مرتضى.
 
 **Topics:** `drone · photogrammetry · aerial-mapping · gsd · surveying · mission-planning · arabic`
 
